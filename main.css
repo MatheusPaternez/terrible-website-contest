@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Footer */
+
+.cookie-popup {
+    position: fixed;
+    bottom: 60px;
+    right: 60px;
+    background-color: rgb(153, 147, 147);
+    color: #4b3638;
+    padding: 20px;
+    width: 300px;
+    z-index: 1000;
+}
+
+.cookie-popup p {
+    margin: 0 0 5px 0;
+    font-family: 'Comic Sans MS';
+    font-size: 30px;
+}
+
+.cookie-popup button {
+    color: #fff;
+    padding: 10px 15px;
+    width: 100%;
+    font-weight: bold;
+    transition: transform 0.1s ease;
+}
+
+.cookie-popup button:active {
+    animation: shake 0.1s linear;
+}
+
+.slide-in {
+    animation: slideUp 0.2s ease-out forwards;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(150%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    50% {
+        transform: translateX(5px);
+    }
+
+    75% {
+        transform: translateX(-3px);
+    }
+}
