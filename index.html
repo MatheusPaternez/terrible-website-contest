@@ -5,25 +5,194 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="main.css">
+    <script src="script.js"></script>
     <title>Worst Website</title>
 </head>
 
 <body>
 
-    <header>
+    <!-- Header -->
 
+    <header>
+        <div class="header-text">
+            <h2>Car Wahs <span>Center</span></h2>
+            <h2 class="thales-number">Call +55(41)9272-8367</h2>
+        </div>
+        <!-- Logo -->
+        <div class="header-logo">
+            <img src="./assets/img/logo.png" alt="Logo">
+        </div>
     </header>
 
-    <main>
+    <!-- Main -->
 
+    <main>
+        <div class="main-top">
+            <div class="img-and-text">
+                <div class="main-text">
+                    <h2>Come and wash your with us car now!!!!!!!!!</h2>
+                    <p>Our beloved team (Thales and Gustavo) are really impressive.<br>They really put a lot of effort on being the world's worst car washers!</p>
+                </div>
+                <div class="main-img">
+                    <img class="washing-car-img" src="./assets/img/washing-car.png" alt="Washing Car">
+                </div>
+            </div>
+            <!-- Price Table -->
+            <div class="table-container">
+                <h2 class="table-title">priCes</h2>
+
+                <table class="anti-ux-table">
+                    <thead>
+                        <tr>
+                            <th>code</th>
+                            <th>description</th>
+                            <th>situation</th>
+                            <th>dollar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="id">1 wash</td>
+                            <td class="description">basic</td>
+                            <td class="status">ok</td>
+                            <td class="price">$86.21</td>
+                        </tr>
+                        <tr>
+                            <td class="id">2 wahs</td>
+                            <td class="description">more than basic</td>
+                            <td class="status">available</td>
+                            <td class="price">$108.32</td>
+                        </tr>
+                        <tr>
+                            <td class="id">3 wash</td>
+                            <td class="description">a little more</td>
+                            <td class="status">on demand</td>
+                            <td class="price">$129.12</td>
+                        </tr>
+                        <tr>
+                            <td class="id">4 wash</td>
+                            <td class="description">a lot</td>
+                            <td class="status">available</td>
+                            <td class="price">$234.32</td>
+                        </tr>
+                        <tr>
+                            <td class="id">5<br> wash</td>
+                            <td class="description">yes it will be clean</td>
+                            <td class="status">available</td>
+                            <td class="price">$598.76</td>
+                        </tr>
+                        <tr>
+                            <td class="id"><br><br><br></td>
+                            <td class="description"></td>
+                            <td class="status"></td>
+                            <td class="price"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="form-container" style="position: relative;">
+            <div>
+            <h1 class="title">Verification of Loyalty</h1>
+            
+
+            <form id="chaos-form">
+                <div class="form-group">
+                    <label for="username">usename</label>
+                    <input type="text" id="username" name="username" placeholder="here" value="here">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">password</label>
+                    <input type="text" id="password" name="password" value="password write here ex:KentaDaiki123" placeholder="...">
+                </div>
+
+                <div class="form-group captcha-group">
+                    <label for="captcha">checkBOX</label>
+                    <div class="captcha-box">
+                        <img src="./assets/img/captcha.jpg" alt="CAPTCHA">
+                        <input type="text" id="captcha" name="captcha" value="Write Here" placeholder="Write Here">
+                    </div>
+                </div>
+
+                <div class="form-group birthdate-group">
+                    <label>birthdate</label>
+                    <div class="birthdate-fields">
+                        <input type="text" id="day" name="day" placeholder="DD" maxlength="2" value="MM">
+                        <input type="text" id="month" name="month" placeholder="MM" maxlength="2" value="DD">
+                        <input type="text" id="year" name="year" placeholder="AAAA" maxlength="4" value="YYYY">
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label for="terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        accept terms
+                    </label>
+                    <div id="terms-content" class="terms-content">
+                        <p>
+                            accept and let us see your data (we dont are responsible about your data, its your problem! last security update: 1987)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="action-button">continue</button>
+                    <button type="reset" class="action-button">clean (we do this with your car too)</button>
+                </div>
+            </form>
+            <p style="margin-top: 50px;" class="instructions">
+                do it and have a chance of winning a brand new Corsa 1999!
+            </p>
+        </div>
+        
+        <img style="width: 300px; transform: translateX(-50%); left: 50%; position: absolute; top: 77%;" src="./assets/img/corsa.jpg" alt="Corsa Car">
+        </div>
+        <div style="margin-bottom: 300px;"></div>
     </main>
+
+    <!-- Footer -->
 
     <footer>
         <div id="cookie-popup" class="cookie-popup slide-in">
-            <p>We use cookies to feed our team and use your informations!</p>
+            <p>We use cookies to have your informations!</p>
             <button id="accept-cookies-btn">Accept</button>
         </div>
     </footer>
+
+    <!-- Popups -->
+
+    <div id="ad-popup" class="ad-popup">
+        <div class="ad-content">
+            <span class="close-btn">&times;</span>
+            <img src="./assets/img/popup-img.jpg" alt="Popup Ad">
+            </a>
+        </div>
+    </div>
+
+    <div id="ad-popup-2" class="ad-popup-2">
+        <div class="ad-content-2">
+            <span class="close-btn-2">&times;</span>
+            <img src="./assets/img/popup-img-2.jpg" alt="Popup Ad">
+            </a>
+        </div>
+    </div>
+
+    <div id="ad-popup-3" class="ad-popup-3">
+        <div class="ad-content-3">
+            <span class="close-btn-3">&times;</span>
+            <img src="./assets/img/popup-img-3.jpg" alt="Popup Ad">
+            </a>
+        </div>
+    </div>
+
+    <div id="ad-popup-4" class="ad-popup-4">
+        <div class="ad-content-4">
+            <span class="close-btn-4">&times;</span>
+            <img src="./assets/img/popup-img-4.jpg" alt="Popup Ad">
+            </a>
+        </div>
+    </div>
 
 </body>
 

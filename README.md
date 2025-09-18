@@ -1,6 +1,6 @@
 ## Terrible Website Contest
 
-A submission for the Digital Aberration Contest of my Web Dev Course.
+A submission for a Terrible Website Contest of my Web Dev Course.
 
 ## About This Project
 
@@ -10,5 +10,4 @@ Key "features" include a painful color scheme, nonsensical navigation all design
 
 ## View The Project
 You can experience this glorious mess in my github profile:
-
 https://github.com/MatheusPaternez
