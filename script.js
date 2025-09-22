@@ -1,6 +1,6 @@
 // Popup 1
 
-// document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     const adPopup = document.getElementById("ad-popup");
     const closeBtn = document.querySelector(".close-btn");
 
@@ -21,7 +21,7 @@
 
 // Popup 2
 
-// document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     const adPopup = document.getElementById("ad-popup-2");
     const closeBtn = document.querySelector(".close-btn-2");
 
@@ -42,7 +42,7 @@
 
 // Popup 3
 
-// document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () => {
     const adPopup = document.getElementById("ad-popup-3");
     const closeBtn = document.querySelector(".close-btn-3");
 
@@ -166,4 +166,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         termsContent.classList.add('hidden');
     });
+
+    const botao = document.getElementById('order-button');
+
+    botao.addEventListener('click', function() {
+        alert('Complete the Verification of Loyalty below first!!!')
+    }
+
+)
 });
